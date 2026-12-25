@@ -1,4 +1,4 @@
-const CACHE = "phase1-gym-v2";
+const CACHE = "phase1-gym-v3";
 const FILES = ["./", "./index.html"];
 
 self.addEventListener("install", e => {

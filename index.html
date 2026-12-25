@@ -6,10 +6,10 @@
 <meta name="theme-color" content="#0b1220">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Greek V-Taper Gym">
-<title>Greek V-Taper & Strength Tracker</title>
+<meta name="apple-mobile-web-app-title" content="Greek V-Taper 11">
+<title>Greek V-Taper Tracker (All 11 Muscles)</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%230b1220'/%3E%3Crect x='24' y='84' width='144' height='24' rx='10' fill='%2338bdf8'/%3E%3Crect x='36' y='52' width='26' height='88' rx='8' fill='%2322c55e'/%3E%3Crect x='130' y='52' width='26' height='88' rx='8' fill='%2322c55e'/%3E%3C/svg%3E">
-<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Greek%20V-Taper%20Gym%20Tracker%22%2C%22short_name%22%3A%22GreekGym%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230b1220%22%2C%22theme_color%22%3A%22%230b1220%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520192%2520192'%253E%253Crect%2520width%3D'192'%2520height%3D'192'%2520rx%3D'36'%2520fill%3D'%25230b1220'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'84'%2520width%3D'144'%2520height%3D'24'%2520rx%3D'10'%2520fill%3D'%252338bdf8'%2F%253E%253Crect%2520x%3D'36'%2520y%3D'52'%2520width%3D'26'%2520height%3D'88'%2520rx%3D'8'%2520fill%3D'%252322c55e'%2F%253E%253Crect%2520x%3D'130'%2520y%3D'52'%2520width%3D'26'%2520height%3D'88'%2520rx%3D'8'%2520fill%3D'%252322c55e'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Greek%20V-Taper%2011%20Tracker%22%2C%22short_name%22%3A%22GreekGym%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230b1220%22%2C%22theme_color%22%3A%22%230b1220%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520192%2520192'%253E%253Crect%2520width%3D'192'%2520height%3D'192'%2520rx%3D'36'%2520fill%3D'%25230b1220'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'84'%2520width%3D'144'%2520height%3D'24'%2520rx%3D'10'%2520fill%3D'%252338bdf8'%2F%253E%253Crect%2520x%3D'36'%2520y%3D'52'%2520width%3D'26'%2520height%3D'88'%2520rx%3D'8'%2520fill%3D'%252322c55e'%2F%253E%253Crect%2520x%3D'130'%2520y%3D'52'%2520width%3D'26'%2520height%3D'88'%2520rx%3D'8'%2520fill%3D'%252322c55e'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D">
 <style>
   :root {
     --bg: #0b1220;
@@ -19,6 +19,8 @@
     --text: #f1f5f9;
     --muted: #94a3b8;
     --accent: #38bdf8;
+    --purple: #a78bfa;
+    --purple-bg: rgba(167, 139, 250, 0.16);
     --green: #22c55e;
     --green-bg: rgba(34, 197, 94, 0.14);
     --amber: #f59e0b;
@@ -34,7 +36,7 @@
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     font-size: 16px; line-height: 1.4; overscroll-behavior-y: none;
   }
-  body { padding-bottom: calc(var(--nav-h) + 100px); }
+  body { padding-bottom: calc(var(--nav-h) + 105px); }
 
   .safety-bar {
     background: #142638; color: #bae6fd; border-bottom: 1px solid #1e40af;
@@ -59,19 +61,26 @@
 
   .pill {
     display: inline-flex; align-items: center; padding: 4px 10px;
-    border-radius: 999px; font-size: 12px; font-weight: 700;
+    border-radius: 999px; font-size: 11.5px; font-weight: 700;
     background: var(--surface2); color: var(--accent); border: 1px solid var(--border);
   }
   .pill.green { background: var(--green-bg); color: #86efac; border-color: #166534; }
   .pill.amber { background: var(--amber-bg); color: #fde68a; border-color: #92400e; }
   .pill.red { background: var(--red-bg); color: #fca5a5; border-color: #991b1b; }
+  .pill.purple { background: var(--purple-bg); color: #ddd6fe; border-color: #6d28d9; }
 
   .banner {
     padding: 12px 14px; border-radius: var(--radius); margin-bottom: 12px;
-    font-weight: 700; font-size: 14px; border: 1px solid;
+    font-weight: 700; font-size: 13.5px; border: 1px solid;
   }
   .banner.deload { background: var(--amber-bg); color: #fde68a; border-color: var(--amber); }
+  .banner.reentry { background: var(--purple-bg); color: #ede9fe; border-color: var(--purple); }
   .banner.danger { background: var(--red-bg); color: #fecaca; border-color: var(--red); }
+
+  .reentry-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border);
+  }
 
   .day-strip {
     display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; margin-bottom: 12px;
@@ -84,7 +93,7 @@
   }
   .day-btn.today { border-color: var(--accent); color: var(--text); }
   .day-btn.selected { background: var(--accent); color: #06131f; border-color: var(--accent); }
-  .day-btn span { font-size: 10px; font-weight: 600; opacity: 0.85; }
+  .day-btn span { font-size: 9.5px; font-weight: 700; opacity: 0.9; }
 
   .btn {
     min-height: 46px; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border);
@@ -94,6 +103,7 @@
   .btn:active { transform: scale(0.98); }
   .btn.primary { background: var(--accent); color: #06131f; border-color: var(--accent); }
   .btn.success { background: var(--green); color: #052e16; border-color: var(--green); }
+  .btn.purple { background: var(--purple); color: #1e1038; border-color: var(--purple); }
   .btn.danger { background: var(--red-bg); color: #fca5a5; border-color: #991b1b; }
   .btn.sm { min-height: 38px; padding: 6px 10px; font-size: 13px; }
   .btn.block { width: 100%; }
@@ -103,7 +113,8 @@
     border-radius: var(--radius); padding: 14px; margin-bottom: 12px;
   }
   .ex-card.done { border-color: #166534; }
-  .ex-name { font-size: 17px; font-weight: 700; margin: 0; }
+  .ex-card.superset { border-left: 4px solid var(--purple); }
+  .ex-name { font-size: 16.5px; font-weight: 700; margin: 0; line-height: 1.3; }
   .ex-meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
   .cue-box {
     background: var(--bg); border-left: 3px solid var(--accent);
@@ -119,9 +130,7 @@
     gap: 6px; align-items: center; margin-bottom: 8px;
   }
   .set-header { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; margin-bottom: 4px; text-align: center; }
-  .set-num {
-    font-weight: 700; color: var(--muted); text-align: center; font-size: 14px;
-  }
+  .set-num { font-weight: 700; color: var(--muted); text-align: center; font-size: 14px; }
   input[type="number"], input[type="date"], input[type="text"] {
     width: 100%; min-height: 44px; background: var(--bg); color: var(--text);
     border: 1px solid var(--border); border-radius: 8px; padding: 8px;
@@ -133,9 +142,7 @@
     background: var(--bg); color: transparent; font-size: 22px; font-weight: 900;
     cursor: pointer; display: flex; align-items: center; justify-content: center;
   }
-  .set-check.checked {
-    background: var(--green); border-color: var(--green); color: #052e16;
-  }
+  .set-check.checked { background: var(--green); border-color: var(--green); color: #052e16; }
 
   .check-item {
     display: flex; align-items: flex-start; gap: 10px; padding: 10px 0;
@@ -145,9 +152,7 @@
   .check-item .set-check { width: 42px; height: 42px; flex-shrink: 0; }
 
   .slider-wrap { margin: 10px 0; }
-  input[type="range"] {
-    width: 100%; height: 38px; accent-color: var(--accent); cursor: pointer;
-  }
+  input[type="range"] { width: 100%; height: 38px; accent-color: var(--accent); cursor: pointer; }
 
   /* Rest Timer Dock */
   .rest-dock {
@@ -216,9 +221,9 @@
   .stat-box { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; }
   .stat-val { font-size: 22px; font-weight: 800; color: var(--accent); }
   .stat-lbl { font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; }
-  .table-list { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-  .table-list th, .table-list td { padding: 8px 6px; border-bottom: 1px solid var(--border); text-align: left; }
-  .table-list th { color: var(--muted); font-size: 11.5px; text-transform: uppercase; }
+  .table-list { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .table-list th, .table-list td { padding: 7px 5px; border-bottom: 1px solid var(--border); text-align: left; }
+  .table-list th { color: var(--muted); font-size: 11px; text-transform: uppercase; }
   details summary { cursor: pointer; font-weight: 700; font-size: 15px; padding: 4px 0; list-style: none; }
   details summary::-webkit-details-marker { display: none; }
   .toast {
@@ -234,7 +239,7 @@
 <body>
 
 <div class="safety-bar">
-  Breathe continuously (inhale lower, exhale push). Stop immediately if chest pain, dizziness, or sharp tendon pain.
+  Breathe continuously (inhale lower, exhale push). Stop if chest pain, dizziness, or sharp tendon pain.
 </div>
 <div id="toast" class="toast">Saved!</div>
 
@@ -242,6 +247,7 @@
   <!-- TAB 1: WORKOUT -->
   <section id="tab-workout" class="tab-view active">
     <div id="weekCard" class="card"></div>
+    <div id="reentryBanner" class="banner reentry" style="display:none;"></div>
     <div id="deloadBanner" class="banner deload" style="display:none;"></div>
     <div id="achillesCarryBanner" class="banner danger" style="display:none;"></div>
 
@@ -256,7 +262,7 @@
   <section id="tab-checkin" class="tab-view">
     <div class="card">
       <div class="card-title">Daily Check-In</div>
-      <div class="muted" style="margin-bottom:10px;">Weigh empty stomach after morning bathroom. Target: 1,850–1,950 kcal · 115–130g protein · 7.5–8h sleep.</div>
+      <div class="muted" style="margin-bottom:10px;">Weigh empty stomach after morning bathroom. Target: 1,850–1,950 kcal · 120–135g protein · 2.5–3.0 L water · 7–7.5h+ sleep.</div>
       <div class="grid-2" style="margin-bottom:10px;">
         <div><label class="field-lbl">Date</label><input type="date" id="ciDate"></div>
         <div><label class="field-lbl">Weight (kg)</label><input type="number" id="ciWeight" step="0.1" inputmode="decimal" placeholder="85.0"></div>
@@ -279,7 +285,7 @@
 
     <div class="card">
       <div class="card-title">Fortnightly Proportions (Greek V-Taper)</div>
-      <div class="muted" style="margin-bottom:10px;">Measure every 2 weeks. Athletic shoulder-to-waist ratio target: 1.45–1.55+.</div>
+      <div class="muted" style="margin-bottom:10px;">Measure every 2 weeks. Athletic shoulder-to-waist ratio target: ~1.45–1.55+.</div>
       <div class="grid-3" style="margin-bottom:10px;">
         <div><label class="field-lbl">Date</label><input type="date" id="fnDate"></div>
         <div><label class="field-lbl">Shoulders (cm)</label><input type="number" id="fnShoulder" step="0.5" inputmode="decimal" placeholder="cm"></div>
@@ -317,8 +323,15 @@
       </div>
       <div class="between" style="padding:10px 0; border-top:1px solid var(--border);">
         <div>
+          <div style="font-weight:700;">Week 1 Re-Entry Mode</div>
+          <div class="muted">2 working sets/ex at RPE 7 (~3 RIR) for your first 5 sessions back.</div>
+        </div>
+        <button id="reentrySettingsBtn" class="btn sm">OFF</button>
+      </div>
+      <div class="between" style="padding:10px 0; border-top:1px solid var(--border);">
+        <div>
           <div style="font-weight:700;">Optional Soft Beep</div>
-          <div class="muted">Visual full-screen flash + vibrate are always ON.</div>
+          <div class="muted">Visual full-screen flash + vibrate stay ON always.</div>
         </div>
         <button id="beepToggleBtn" class="btn sm">OFF</button>
       </div>
@@ -335,15 +348,25 @@
     </div>
 
     <div class="card">
-      <div class="card-title">Greek V-Taper, Foot & Breathing Rules</div>
+      <details>
+        <summary class="between">
+          <span>All 11 Muscle Groups — Weekly Audit</span>
+          <span class="pill green">2×+/wk</span>
+        </summary>
+        <div id="muscleAuditWrap" style="margin-top:8px;"></div>
+      </details>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Quick Training & Recovery Rules</div>
       <div class="cue-box" style="margin-top:6px;">
-        <strong>No Gym Cardio Needed:</strong> Your 8,000–10,000+ daily office/store steps handle fat-burning NEAT. Only do a 15-min post-dinner walk if daily steps drop below 6,000.
+        <strong>Office NEAT Cardio:</strong> 8,000–10,000 daily store steps cover fat loss. Add a 15-min post-dinner walk only on desk-heavy days under 6,000 steps.
       </div>
       <div class="cue-box" style="border-left-color:var(--green);">
-        <strong>Foot & Achilles Healing:</strong> Do the 2-min Short-Foot Arch Drill daily + Seated Calf Raises (soleus) + flat-floor calf raises (never off a stair ledge until 100% pain-free). Keep pain ≤3/10.
+        <strong>Foot & Achilles Guardrail:</strong> Keep pain ≤3/10, no stair-ledge heel drops until pain-free, and do the daily 2-min Short-Foot Arch Drill.
       </div>
       <div class="cue-box" style="border-left-color:var(--amber);">
-        <strong>Skip List:</strong> No heavy side bends (widens waist), no running/jumping, no decline bench (GERD), no breath-holding (Valsalva).
+        <strong>Skips & Nutrition:</strong> Zero sugary drinks, no tea/coffee, ~2.5–3.0 L water. Skip heavy side bends (widen waist), decline bench (GERD), sprints/HIIT, and breath-holding.
       </div>
       <button class="btn danger block" id="resetAllBtn" style="margin-top:10px;">Erase All Local Data</button>
     </div>
@@ -422,130 +445,145 @@
 
 <script>
 /* ==========================================================================
-   EDITABLE WORKOUT PLAN DATA (5-DAY GREEK V-TAPER + POSTURE + FOOT HEALING)
-   100% Dumbbells, Machines & Cables — Zero Wasted Gym Cardio
+   EDITABLE WORKOUT PLAN DATA — ALL 11 MUSCLE GROUPS (5-DAY DB/MACHINE/CABLE)
    ========================================================================== */
 const PLAN_DATA = {
   weeks: [
-    { from: 1,  to: 2,  focus: "Motor Learning & Form Lock",      setsLabel: "2-3 sets/ex", targetRpe: "7.0", deload: false, note: "Master machine setups, strict tempo & continuous breathing; leave 2-3 reps in reserve." },
-    { from: 3,  to: 5,  focus: "Greek V-Taper Foundation",        setsLabel: "3-4 sets/ex", targetRpe: "7.5-8", deload: false, note: "Push working sets to RPE 8 (1-2 RIR). Use Double Progression (+2.5 kg upper, +2.5-5 kg lower)." },
-    { from: 6,  to: 6,  focus: "DELOAD #1 (Tendon & CNS Reset)", setsLabel: "2 sets (-20% load)", targetRpe: "5-6", deload: true, note: "Cut sets to 2 and drop weight 15-20% so Achilles, shoulders & nervous system supercompensate." },
-    { from: 7,  to: 11, focus: "V-Taper & Fat-Loss Acceleration", setsLabel: "3-4 sets/ex", targetRpe: "8.0", deload: false, note: "12 weekly lateral-raise sets + incline chest + lats build wide shoulders while waist trims." },
-    { from: 12, to: 12, focus: "DELOAD #2 + 90-Day Labs",         setsLabel: "2 sets (-20% load)", targetRpe: "5-6", deload: true, note: "Recovery week + repeat blood labs (LFT, FBS, HbA1c, Lipids, B12, Vit D, TSH)." },
-    { from: 13, to: 17, focus: "Strength & Definition Lock",      setsLabel: "3-4 sets/ex", targetRpe: "8.0", deload: false, note: "Progress Goblet Squat depth & RDL load; keep flat-floor calf raises slow and controlled." },
-    { from: 18, to: 18, focus: "DELOAD #3",                       setsLabel: "2 sets (-20% load)", targetRpe: "5-6", deload: true, note: "Recovery week. Compare front/side/back posture & V-taper progress photos." },
-    { from: 19, to: 23, focus: "Slim Greek Physique Peak",        setsLabel: "3-4 sets/ex", targetRpe: "8-8.5", deload: false, note: "Target 73-75 kg lean athletic build with strong upright posture and pain-free ankles." },
-    { from: 24, to: 24, focus: "DELOAD #4 + Maintenance Break",   setsLabel: "2 sets (-20% load)", targetRpe: "5-6", deload: true, note: "2-week maintenance calories before starting next lean muscle phase." }
+    { from: 1,  to: 1,  focus: "Smart Re-Entry & Muscle Memory",  setsLabel: "2 sets/ex (toggle)", targetRpe: "7.0", deload: false, note: "Ease tendons & appetite back in cleanly; leave ~3 reps in reserve." },
+    { from: 2,  to: 5,  focus: "All-11 Hypertrophy Ramp",         setsLabel: "3-4 sets/ex", targetRpe: "8-9", deload: false, note: "Push working sets to 0-2 RIR. Double Progression: +2.5 kg upper, +2.5-5 kg lower." },
+    { from: 6,  to: 6,  focus: "DELOAD #1 (Tendon & CNS Reset)",  setsLabel: "2 sets (-15-20% load)", targetRpe: "5-6", deload: true, note: "Cut sets to 2 and drop weight 15-20% so Achilles, joints & CNS rebound." },
+    { from: 7,  to: 11, focus: "Recomp & Lean Strength Push",     setsLabel: "3-4 sets/ex", targetRpe: "8-9.5", deload: false, note: "Stay close to failure on cables/machines; waist trims while shoulders & back fill out." },
+    { from: 12, to: 12, focus: "DELOAD #2 + 90-Day Labs",          setsLabel: "2 sets (-15-20% load)", targetRpe: "5-6", deload: true, note: "Recovery week + repeat blood labs (LFT, FBS, HbA1c, Lipids, B12, Vit D, TSH)." },
+    { from: 13, to: 17, focus: "Density, Forearms & Core Lock",   setsLabel: "3-4 sets/ex", targetRpe: "8-9.5", deload: false, note: "Progress RDL, Leg Press & stretched arms (incline curl + overhead tricep)." },
+    { from: 18, to: 18, focus: "DELOAD #3",                        setsLabel: "2 sets (-15-20% load)", targetRpe: "5-6", deload: true, note: "Recovery week. Compare front, side, 3/4, and rear posture photos." },
+    { from: 19, to: 23, focus: "Lean Athletic Peak (~70-74 kg)",  setsLabel: "3-4 sets/ex", targetRpe: "8.5-9.5", deload: false, note: "Target sharp V-taper proportions, strong upper back, and pain-free ankles." },
+    { from: 24, to: 24, focus: "DELOAD #4 + Maintenance Break",    setsLabel: "2 sets (-15-20% load)", targetRpe: "5-6", deload: true, note: "2-week maintenance calories before starting your next lean build block." }
   ],
 
-  // 5-Minute Pre-Lift Warm-Up (Every Gym Day)
+  muscleAudit: [
+    { num: "01", name: "Shoulders (Side / Rear / Front)", sets: "~13.5 / ~9 / ~4.5 eff", angle: "3D cap; minimal front-delt junk volume" },
+    { num: "02", name: "Chest",                           sets: "12 direct (50% upper)", angle: "Upper shelf + stretched pec deck" },
+    { num: "03", name: "Back (Lats + Upper)",             sets: "~20 eff",               angle: "V-taper width + thick mid-back" },
+    { num: "04", name: "Biceps",                          sets: "~13.5 eff",             angle: "Incline peak + hammer thickness" },
+    { num: "05", name: "Triceps",                         sets: "~12 eff",               angle: "Overhead long head + pushdown" },
+    { num: "06", name: "Forearms",                        sets: "~15 eff",               angle: "Wrist/reverse curls + hammer + carry" },
+    { num: "07", name: "Abs / Core",                      sets: "~10-12 direct/carry",   angle: "Flexion + anti-rotation + chop" },
+    { num: "08", name: "Glutes",                          sets: "~10 eff",               angle: "Abduction + RDL hinge + press" },
+    { num: "09", name: "Quads",                           sets: "9 direct",              angle: "Press + box squat + stretched leg ext" },
+    { num: "10", name: "Hamstrings",                      sets: "9 direct",              angle: "Seated curl + RDL hip hinge" },
+    { num: "11", name: "Calves",                          sets: "8 direct",              angle: "Seated soleus + flat-floor gastroc" }
+  ],
+
+  // Daily 4-Minute Warm-Up (Before Every Lift)
   warmup: [
     { id: "wu_pumps", text: "15 seated ankle pumps + A-Z toe alphabet each foot" },
-    { id: "wu_arch",  text: "Short-Foot Arch Drill — pull foot ball toward heel without curling toes (10 × 5s/foot)", holdSec: 5 },
+    { id: "wu_arch",  text: "Short-Foot Arch Drill — lift arch without curling toes (10 × 5s/foot)", holdSec: 5 },
     { id: "wu_bal",   text: "Wall single-leg balance — 20s each leg", holdSec: 20 },
     { id: "wu_arms",  text: "10 arm circles forward + 10 backward" },
-    { id: "wu_pull",  text: "15 light cable or band pull-aparts (shoulder warm-up)" },
-    { id: "wu_set1",  text: "1 light warm-up set (50% weight × 8-10 reps) of Exercise 1" }
+    { id: "wu_pull",  text: "15 light cable/band pull-aparts (opt: 2 × 6 light 4-8 kg KB halos on upper days)" },
+    { id: "wu_set1",  text: "1 light set (50% weight × 8-10 reps) of Ex 1 · Scan left side for bar/cable clearance" }
   ],
 
-  // Wed & Sun Recovery + Foot/Posture Maintenance Checklist
+  // Wed & Sun Recovery + Foot/Posture Routine (10 min)
   restDayChecklist: [
-    { id: "rd_arch",  text: "2-Min Short-Foot Arch Drill (barefoot: lift foot arch 5s × 10 reps/foot)", holdSec: 5 },
-    { id: "rd_pumps", text: "15 seated ankle pumps + A-Z toe alphabet each foot" },
-    { id: "rd_chin",  text: "Wall Chin Tucks — 2 × 10 (5s hold) + Doorway Pec Stretch (2 × 30s)", holdSec: 30 },
-    { id: "rd_steps", text: "Office/Daily Steps Check: 8,000-10,000 steps (do 15m evening walk only if <6,000)" }
+    { id: "rd_arch",  text: "Short-Foot Arch Drill (barefoot: 10 × 5s hold/foot)", holdSec: 5 },
+    { id: "rd_pumps", text: "15 seated ankle pumps + A-Z toe alphabet + wall single-leg balance (2 × 20s)", holdSec: 20 },
+    { id: "rd_chin",  text: "Wall Chin Tucks (2 × 10, 5s hold) + Doorway Pec Stretch (2 × 30s/side)", holdSec: 30 },
+    { id: "rd_steps", text: "Office/Daily Steps Check: 8,000-10,000 steps (15m dinner walk only if <6,000)" }
   ],
 
   // Day keys match JS getDay(): 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat, 0=Sun
   schedule: {
     1: {
-      short: "Mon", tag: "UP-A", title: "Upper A — Upper Chest, Lats & Posture",
-      subtitle: "45 min · Dumbbells, Machines & Cables (Mandatory)", type: "lift",
+      short: "Mon", tag: "UP-A", title: "Upper A — Chest, Back Width, Side Delts & Abs",
+      subtitle: "~45 min · DB, Machines & Cables", type: "lift",
       exercises: [
-        { id: "mon_inc",      name: "30° Incline Dumbbell Press",        baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",    tempo: "3-1-1-0", restSec: 90, rpe: "7-8",   group: "upper", cue: "Builds upper chest shelf to lift chest/gyno line; 30° incline protects against GERD." },
-        { id: "mon_lat",      name: "Wide-Grip Lat Pulldown (Machine)",  baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",    tempo: "2-1-1-1", restSec: 90, rpe: "7-8",   group: "upper", cue: "Increases back width to build a slim-waist V-taper; pull bar to upper collarbone." },
-        { id: "mon_chest",    name: "Seated Machine Chest Press",        baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",   tempo: "3-1-1-0", restSec: 75, rpe: "7-8",   group: "upper", cue: "Overall chest strength & firmness; keep elbows at 45° angle (not flared 90°)." },
-        { id: "mon_csrow",    name: "Chest-Supported Row (Machine/DB)",  baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",   tempo: "2-1-1-1", restSec: 75, rpe: "7-8",   group: "upper", cue: "Pulls rounded shoulders back and thickens upper back without lower-back strain." },
-        { id: "mon_latraise", name: "DB or Cable Lateral Raises",        baseSets: 4, repMin: 12, repMax: 15, repText: "12-15",   tempo: "2-0-1-1", restSec: 60, rpe: "7.5-8", group: "upper", cue: "#1 Greek shoulder-width exercise; use light weight with strict form (raise 30° forward)." },
-        { id: "mon_face",     name: "Cable Rope Face Pulls",             baseSets: 3, repMin: 15, repMax: 15, repText: "15",      tempo: "2-1-1-1", restSec: 60, rpe: "7",     group: "upper", cue: "Directly corrects forward-shoulder posture; pull rope toward forehead with thumbs back." }
+        { id: "mon_inc",      name: "30° Incline Dumbbell Press",         baseSets: 3, repMin: 6,  repMax: 10, repText: "6-10",     tempo: "3-1-1-0", restSec: 120, rpe: "8-9",    group: "upper", cue: "Lower deep to upper chest, pause 1s; builds upper shelf and keeps GERD calm." },
+        { id: "mon_lat",      name: "Wide-Grip Lat Pulldown",             baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",     tempo: "2-1-1-1", restSec: 90,  rpe: "8-9",    group: "upper", cue: "Full lat stretch at top, pull to upper collarbone for V-taper width." },
+        { id: "mon_chest",    name: "Seated Machine Chest Press",         baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",     tempo: "3-1-1-0", restSec: 90,  rpe: "8-9",    group: "upper", cue: "Elbows ~45° from torso; smooth push leaving 1-2 reps in reserve." },
+        { id: "mon_csrow",    name: "Chest-Supported Row (Machine/DB)",   baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",     tempo: "2-1-1-1", restSec: 90,  rpe: "8-9",    group: "upper", cue: "Chest glued to pad; drive elbows back for thick upper back & upright posture." },
+        { id: "mon_latraise", name: "Seated DB or Cable Lateral Raise",   baseSets: 4, repMin: 12, repMax: 15, repText: "12-15",    tempo: "2-0-1-1", restSec: 60,  rpe: "8.5-9.5", group: "upper", cue: "Raise ~30° forward of body (scapular plane); key driver of shoulder width." },
+        { id: "mon_ss_fp_ab", name: "Superset: Cable Rope Face Pull + Captain's Chair Knee Raise (or Cable Crunch)", baseSets: 3, repMin: 12, repMax: 15, repText: "12-15 ea", tempo: "2-1-1-1", restSec: 60, rpe: "8-9", group: "upper", isSuperset: true, cue: "Do Face Pulls (rear delts/posture) straight into Knee Raises/Cable Crunch (loaded abs), then rest 60s." }
       ]
     },
     2: {
-      short: "Tue", tag: "LO-A", title: "Lower A — Athletic Legs, Core & Soleus",
-      subtitle: "45 min · Dumbbells, Machines & Cables (Mandatory)", type: "lift",
+      short: "Tue", tag: "LO-A", title: "Lower A — Quads, Hams, Glutes, Calves & Forearms",
+      subtitle: "~42 min · DB, Machines & Cables", type: "lift",
       exercises: [
-        { id: "tue_press",  name: "45° / Horizontal Leg Press",        baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",   tempo: "3-1-1-0", restSec: 90, rpe: "7-8",   group: "lower", cue: "Place feet middle-to-high on platform and push through heels (Achilles safe); exhale on push." },
-        { id: "tue_curl",   name: "Seated Leg Curl Machine",           baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",   tempo: "2-1-1-0", restSec: 75, rpe: "7-8",   group: "lower", cue: "Zero ankle pressure; seated position avoids lying face-down so GERD stays quiet." },
-        { id: "tue_squat",  name: "Goblet Box Squat (DB to Bench)",    baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",   tempo: "3-1-1-0", restSec: 90, rpe: "7-8",   group: "lower", cue: "Real functional strength & controlled depth; sit back to knee-height bench, drive through heels." },
-        { id: "tue_abd",    name: "Hip Abduction Machine",             baseSets: 3, repMin: 12, repMax: 15, repText: "12-15",   tempo: "2-1-1-1", restSec: 60, rpe: "7-8",   group: "lower", cue: "Outer glutes stabilize knee & ankle alignment so misstep pain disappears." },
-        { id: "tue_scalf",  name: "Seated Calf Raise Machine",         baseSets: 3, repMin: 12, repMax: 15, repText: "12-15",   tempo: "3-1-2-0", restSec: 60, rpe: "Pain ≤3/10", group: "rehab", isCalf: true, cue: "Soleus + Achilles healer; use light load and lower slowly (keep tendon pain ≤3/10)." },
-        { id: "tue_pallof", name: "Standing Cable Pallof Press",       baseSets: 3, repMin: 10, repMax: 10, repText: "10/side", tempo: "2-2-1-0", restSec: 45, rpe: "7",     group: "core",  cue: "Builds a deep, tight core without thickening the waist; press out and hold 2s." }
+        { id: "tue_press",     name: "45° / Horizontal Leg Press",          baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",              tempo: "3-1-1-0",    restSec: 120, rpe: "8-9",       group: "lower", cue: "Feet mid-to-high on sled, drive via heels/mid-foot (spares Achilles); exhale steadily." },
+        { id: "tue_curl",      name: "Seated Leg Curl Machine",             baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",             tempo: "2-1-1-0",    restSec: 90,  rpe: "8-9",       group: "lower", cue: "Best stretched hamstring machine and GERD-safe (avoids lying face-down)." },
+        { id: "tue_squat",     name: "DB Goblet Box Squat",                 baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",              tempo: "3-1-1-0",    restSec: 90,  rpe: "8-9",       group: "lower", cue: "Sit back to knee-height bench, tall torso, steady heel drive. (Swap to Split Squat only when ankle pain = 0/10.)" },
+        { id: "tue_abd",       name: "Hip Abduction Machine (or Glute Thrust)", baseSets: 3, repMin: 12, repMax: 15, repText: "12-15",         tempo: "2-1-1-1",    restSec: 60,  rpe: "8.5-9",     group: "lower", cue: "Outer glute stability protects knees and ankles on uneven floors." },
+        { id: "tue_scalf",     name: "Seated Calf Raise Machine (Soleus)",  baseSets: 4, repMin: 10, repMax: 15, repText: "10-15",             tempo: "3-1-2-0",    restSec: 60,  rpe: "Pain ≤3/10", group: "rehab", isCalf: true, cue: "Slow 3s lower, 1s bottom pause; soleus absorbs Achilles load. Keep tendon pain ≤3/10." },
+        { id: "tue_ss_fa_pal", name: "Superset: Seated DB Wrist/Reverse Curl + Cable Pallof Press", baseSets: 2, repMin: 12, repMax: 15, repText: "12-15 / 10 ea", tempo: "Controlled", restSec: 45, rpe: "8", group: "forearm", isSuperset: true, cue: "Forearm curls straight into Pallof Press (anti-rotation waist-tight core), then rest 45s. Log wrist curl weight/reps." }
       ]
     },
     3: {
       short: "Wed", tag: "REST", title: "Full Rest + Foot Arch & Posture",
-      subtitle: "Recovery day · Office walking handles daily cardio", type: "rest"
+      subtitle: "10-min recovery routine · Store walking covers NEAT cardio", type: "rest"
     },
     4: {
-      short: "Thu", tag: "UP-B", title: "Upper B — Shoulders, V-Taper & Arms",
-      subtitle: "45 min · Dumbbells, Machines & Cables (Mandatory)", type: "lift",
+      short: "Thu", tag: "UP-B", title: "Upper B — 3D Shoulders, Back Density & Arms",
+      subtitle: "~44 min · DB, Machines & Cables", type: "lift",
       exercises: [
-        { id: "thu_ohp",    name: "Seated Machine / DB Shoulder Press", baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",       tempo: "2-1-1-0", restSec: 90, rpe: "7-8",   group: "upper", cue: "Full upper-body pushing strength & shoulder caps; keep ribs down (no lower-back arch)." },
-        { id: "thu_nlat",   name: "Neutral / V-Grip Lat Pulldown",     baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",      tempo: "2-1-1-1", restSec: 90, rpe: "7-8",   group: "upper", cue: "Hits lower lats to create a sharp V-shape; pull handles to upper chest." },
-        { id: "thu_pec",    name: "Pec Deck Fly Machine",              baseSets: 3, repMin: 12, repMax: 15, repText: "12-15",      tempo: "3-1-1-1", restSec: 60, rpe: "7.5-8", group: "upper", cue: "Chest definition; lock shoulders back against pad and squeeze smoothly." },
-        { id: "thu_wrow",   name: "Seated Cable Row (Wide / Elbows Out)", baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",   tempo: "2-1-1-1", restSec: 75, rpe: "7-8",   group: "upper", cue: "Strengthens mid-traps & rear delts to cure slouching." },
-        { id: "thu_1lat",   name: "Single-Arm Cable Lateral Raise",    baseSets: 4, repMin: 12, repMax: 15, repText: "12-15",      tempo: "2-0-1-1", restSec: 45, rpe: "8",     group: "upper", cue: "Constant cable tension builds round, athletic shoulders fast." },
-        { id: "thu_ss_arm", name: "Superset: Incline DB Curl + Cable Tricep Pushdown", baseSets: 3, repMin: 10, repMax: 12, repText: "10-12 ea", tempo: "2-0-1-0", restSec: 60, rpe: "8", group: "upper", cue: "Slim, defined arms; do curl then tricep pushdown back-to-back to save time." }
+        { id: "thu_ohp",    name: "Seated Machine / DB Shoulder Press (or 1-Arm KB Press)", baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",    tempo: "2-1-1-0", restSec: 105, rpe: "8-9",    group: "upper", cue: "Pad upright, ribs stacked down (no arch); exhale firmly on press. Watch left side overhead." },
+        { id: "thu_nlat",   name: "Neutral / V-Grip Lat Pulldown",          baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",     tempo: "2-1-1-1", restSec: 90,  rpe: "8-9",    group: "upper", cue: "Drive elbows down close to ribs for lower-lat V-taper." },
+        { id: "thu_pec",    name: "Pec Deck Fly Machine",                   baseSets: 3, repMin: 10, repMax: 15, repText: "10-15",    tempo: "3-1-1-1", restSec: 75,  rpe: "8.5-9.5", group: "upper", cue: "Pause 1s in the deep chest stretch; shoulders pinned down and back." },
+        { id: "thu_wrow",   name: "Wide-Grip Seated Cable Row",             baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",    tempo: "2-1-1-1", restSec: 90,  rpe: "8-9",    group: "upper", cue: "Elbows ~45-60° out to thicken rhomboids & mid-traps for your rear V-taper." },
+        { id: "thu_1lat",   name: "Single-Arm Cable Lateral Raise",         baseSets: 4, repMin: 12, repMax: 15, repText: "12-15",    tempo: "2-0-1-1", restSec: 45,  rpe: "8.5-9.5", group: "upper", cue: "Cable running behind/beside hip keeps tension through the stretched bottom." },
+        { id: "thu_ss_arm", name: "Superset: Incline DB Curl + Overhead Cable Rope Tricep Ext", baseSets: 3, repMin: 10, repMax: 12, repText: "10-12 ea", tempo: "2-0-1-0", restSec: 60, rpe: "8.5-9.5", group: "upper", isSuperset: true, cue: "Stretched-position arms! Bicep peak + long-head tricep horseshoe back-to-back, then rest 60s." }
       ]
     },
     5: {
-      short: "Fri", tag: "LO-B", title: "Lower B — Posterior, Glutes, Carry & Foot",
-      subtitle: "45 min · Dumbbells, Machines & Cables (Mandatory)", type: "lift",
+      short: "Fri", tag: "LO-B", title: "Lower B — Hinge, Quads, Calves, Abs & Grip",
+      subtitle: "~42 min · DB, Machines & Cables", type: "lift",
       exercises: [
-        { id: "fri_rdl",    name: "Dumbbell Romanian Deadlift (RDL)",  baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",      tempo: "3-1-1-0", restSec: 90, rpe: "7-8",   group: "lower", cue: "Full posterior strength & upright posture; keep back completely flat and stop at mid-shin." },
-        { id: "fri_ext",    name: "Leg Extension Machine",             baseSets: 3, repMin: 12, repMax: 15, repText: "12-15",      tempo: "2-1-1-1", restSec: 60, rpe: "7.5-8", group: "lower", cue: "Clean quad tone & knee strength with zero foot/heel impact." },
-        { id: "fri_curl",   name: "Seated Leg Curl Machine",           baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",      tempo: "2-1-1-0", restSec: 75, rpe: "7-8",   group: "lower", cue: "Balances hamstrings to boost walking & standing stamina at work." },
-        { id: "fri_carry",  name: "Single-Arm DB Suitcase Carry",      baseSets: 3, repMin: 25, repMax: 25, repText: "25m/side",   tempo: "Walk",    restSec: 60, rpe: "7",     group: "carry", cue: "Full-body posture, grip & anti-slouch core; walk tall without leaning to either side." },
-        { id: "fri_fcalf",  name: "Flat-Floor Slow Calf Raise (or 30s Seated Iso if Sore)", baseSets: 3, repMin: 12, repMax: 15, repText: "12-15", tempo: "3-1-2-0", restSec: 60, rpe: "Pain ≤3/10", group: "rehab", holdSec: 30, isCalf: true, cue: "Do on flat floor ONLY — never drop heels off a stair edge until 100% healed. Use 30s Seated Iso if sore." },
-        { id: "fri_abs",    name: "Captain's Chair Knee Raise (or Dead Bugs)", baseSets: 3, repMin: 10, repMax: 12, repText: "10-12", tempo: "2-1-1-0", restSec: 45, rpe: "7.5",   group: "core",  cue: "Tightens lower abs; upright captain's chair or flat dead bugs keep GERD calm." }
+        { id: "fri_rdl",   name: "Dumbbell Romanian Deadlift (RDL)",       baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12",       tempo: "3-1-1-0", restSec: 120, rpe: "8-9",       group: "lower", cue: "Hips push back, flat spine, DBs graze thighs to mid-shin; big hamstring/glute stretch." },
+        { id: "fri_ext",   name: "Seated Leg Extension Machine",           baseSets: 3, repMin: 10, repMax: 15, repText: "10-15",      tempo: "2-1-1-1", restSec: 75,  rpe: "8.5-9.5",   group: "lower", cue: "Recline seat slightly for extra quad stretch; zero heel/ankle stress." },
+        { id: "fri_curl",  name: "Seated Leg Curl Machine",                baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",      tempo: "2-1-1-0", restSec: 75,  rpe: "8.5-9",     group: "lower", cue: "Pause 1s at full knee extension (top of pad) for maximal stretch tension." },
+        { id: "fri_carry", name: "Single-Arm DB Suitcase Carry",           baseSets: 3, repMin: 25, repMax: 30, repText: "25-30m/side", tempo: "Walk",    restSec: 60,  rpe: "7.5-8",     group: "carry", cue: "Heavy grip/forearm + anti-lean posture; walk dead straight without tilting." },
+        { id: "fri_fcalf", name: "Flat-Floor Slow Calf Raise (or 3×30s Seated Iso)", baseSets: 4, repMin: 12, repMax: 15, repText: "12-15", tempo: "3-1-2-0", restSec: 60, rpe: "Pain ≤3/10", group: "rehab", holdSec: 30, isCalf: true, cue: "Flat floor only — avoid stair-ledge heel drops until pain-free. Switch to 30s Seated Iso if pain >3/10." },
+        { id: "fri_abs",   name: "Captain's Chair Knee / Leg Raise",       baseSets: 3, repMin: 10, repMax: 15, repText: "10-15",      tempo: "2-1-1-0", restSec: 60,  rpe: "8-9",       group: "core",  cue: "Curl pelvis gently up rather than swinging legs for real lower-ab load." }
       ]
     },
     6: {
-      short: "Sat", tag: "V-TAP", title: "V-Taper, Arms, Posture & Foot Polish",
-      subtitle: "35-40 min · Bonus Accelerator (Optional on Heavy Work Weeks)", type: "lift", optionalDay: true,
+      short: "Sat", tag: "POLSH", title: "Weak-Point Polish — Delts, Back, Chest, Arms & Forearms",
+      subtitle: "~40 min · All-Angles Finishing Day", type: "lift",
       exercises: [
-        { id: "sat_row",    name: "Single-Arm DB or Cable Row",        baseSets: 3, repMin: 10, repMax: 12, repText: "10-12/arm",  tempo: "2-1-1-1", restSec: 60, rpe: "7.5-8", group: "upper", cue: "Fixes left-right back imbalances and adds lat thickness." },
-        { id: "sat_inc",    name: "30° Incline Chest Press Machine",   baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",      tempo: "3-1-1-0", restSec: 60, rpe: "7.5-8", group: "upper", cue: "Extra upper-chest volume without shoulder joint fatigue." },
-        { id: "sat_lat",    name: "Dumbbell Lateral Raises",           baseSets: 4, repMin: 12, repMax: 15, repText: "12-15",      tempo: "2-0-1-1", restSec: 45, rpe: "8",     group: "upper", cue: "Completes 12 direct side-delt sets/week for wide athletic shoulders." },
-        { id: "sat_rpec",   name: "Reverse Pec Deck Machine",          baseSets: 3, repMin: 15, repMax: 15, repText: "15",         tempo: "2-1-1-1", restSec: 45, rpe: "7.5",   group: "upper", cue: "Best machine for rounded shoulders and clean neck-line posture." },
-        { id: "sat_ss_arm", name: "Superset: DB Hammer Curls + Overhead Cable Tricep Ext", baseSets: 3, repMin: 12, repMax: 12, repText: "12 each", tempo: "2-0-1-0", restSec: 60, rpe: "8", group: "upper", cue: "Builds forearm & long-head tricep definition so T-shirts fit sharp." },
-        { id: "sat_fin",    name: "Posture + Foot Finisher (Chin Tucks, Pec Stretch, 1-Leg Balance)", baseSets: 2, repMin: 30, repMax: 30, repText: "2 rounds", tempo: "Hold", restSec: 30, rpe: "Pain ≤3/10", group: "rehab", holdSec: 30, cue: "2 rounds: Wall Chin Tucks (10×5s) + Doorway Pec Stretch (30s/side) + Single-Leg Balance (30s/leg)." }
+        { id: "sat_row",      name: "Single-Arm Cable or DB Row",        baseSets: 3, repMin: 8,  repMax: 12, repText: "8-12/arm", tempo: "2-1-1-1",    restSec: 75, rpe: "8-9",    group: "upper", cue: "Full forward shoulder reach on stretch; fixes left-right imbalances." },
+        { id: "sat_inc",      name: "30° Incline Chest Press Machine",   baseSets: 3, repMin: 10, repMax: 12, repText: "10-12",    tempo: "3-1-1-0",    restSec: 75, rpe: "8-9",    group: "upper", cue: "Extra upper-chest volume without shoulder joint grind." },
+        { id: "sat_lat",      name: "DB Lateral Raise",                  baseSets: 4, repMin: 12, repMax: 15, repText: "12-15",    tempo: "2-0-1-1",    restSec: 45, rpe: "9-9.5",  group: "upper", cue: "Optional intensity boost: on final 2 sets, add 4-5 smooth half-reps at the bottom after failure." },
+        { id: "sat_rpec",     name: "Reverse Pec Deck Machine",          baseSets: 3, repMin: 12, repMax: 15, repText: "12-15",    tempo: "2-1-1-1",    restSec: 60, rpe: "8.5-9",  group: "upper", cue: "Capped rear delts + pulls rounded shoulders upright." },
+        { id: "sat_ss_arm",   name: "Superset: DB Hammer Curl + Cable Rope Tricep Pushdown", baseSets: 3, repMin: 10, repMax: 12, repText: "10-12 ea", tempo: "2-0-1-0", restSec: 60, rpe: "8.5-9.5", group: "upper", isSuperset: true, cue: "Brachialis + outer forearm + lateral tricep sharpness back-to-back, then rest 60s." },
+        { id: "sat_ss_fa_wc", name: "Superset: Seated DB Wrist/Reverse Curl + Standing Cable Woodchop (light)", baseSets: 2, repMin: 12, repMax: 15, repText: "12-15 ea", tempo: "Controlled", restSec: 45, rpe: "7.5-8", group: "forearm", isSuperset: true, cue: "Finishes forearms & athletic core cleanly (avoid heavy side bends). Rest 45s between rounds." }
       ]
     },
     0: {
-      short: "Sun", tag: "REST", title: "Full Rest + Foot Arch & Posture",
-      subtitle: "Complete recovery · Weekly JSON backup & check-in review", type: "rest"
+      short: "Sun", tag: "REST", title: "Full Rest + Foot Arch, Posture & Backup",
+      subtitle: "10-min recovery routine · Weight/waist review & JSON export", type: "rest"
     }
   }
 };
 
-// Keeps readable names in History/PBs if any sessions were logged on the earlier template
+// Keeps readable exercise names in History/PBs for any sessions logged on v1/v2 templates
 const LEGACY_NAME_MAP = {
   mon_row: "Seated Cable Row (Neutral V-Grip)",
+  mon_face: "Cable Rope Face Pulls",
   mon_curl: "Seated Alternating DB Bicep Curl",
-  tue_abd: "Hip Abduction Machine",
   tue_calf: "Seated Isometric / Flat Calf Raise",
+  tue_pallof: "Standing Cable Pallof Press",
   thu_inc: "30° Incline Machine / DB Press",
   thu_lat: "Wide-Grip Lat Pulldown",
   thu_raise: "Seated DB Lateral Raises",
   thu_1row: "Single-Arm Cable Row",
   thu_tri: "Cable Rope Tricep Pushdown",
   fri_bug: "Dead Bugs (Floor)",
-  fri_bal: "Wall Single-Leg Balance + Calf Protocol"
+  fri_bal: "Wall Single-Leg Balance + Calf Protocol",
+  sat_fin: "Posture + Foot Finisher"
 };
 
 /* ==========================================================================
-   STATE & STORAGE
+   STATE & STORAGE (SAME KEY FOR ZERO DATA LOSS)
    ========================================================================== */
 const STORAGE_KEY = "phase1_gym_tracker_v1";
 const DAY_ORDER = [1, 2, 3, 4, 5, 6, 0];
@@ -560,6 +598,7 @@ function localDateStr(d = new Date()) {
 function defaultState() {
   return {
     startDate: localDateStr(),
+    reentryMode: true,  // Default ON for Week 1 comeback (2 sets · RPE 7); user can toggle OFF anytime
     softBeep: false,
     sessions: [],
     checkins: [],
@@ -573,7 +612,9 @@ function loadState() {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return defaultState();
     const parsed = JSON.parse(raw);
-    return Object.assign(defaultState(), parsed);
+    const merged = Object.assign(defaultState(), parsed);
+    if (typeof parsed.reentryMode !== "boolean") merged.reentryMode = false;
+    return merged;
   } catch (e) {
     return defaultState();
   }
@@ -604,9 +645,44 @@ function getWeekInfo() {
 }
 
 function getTargetSets(ex, weekInfo) {
-  if (weekInfo.block.deload) return 2;
-  if (weekInfo.weekNum === 1) return Math.min(ex.baseSets, 3);
+  if (weekInfo.block.deload || state.reentryMode) return 2;
   return ex.baseSets;
+}
+
+function syncDraftSetsToMode(draft, dayObj, weekInfo) {
+  if (!dayObj.exercises) return;
+  dayObj.exercises.forEach(ex => {
+    const targetN = getTargetSets(ex, weekInfo);
+    const cur = draft.exercises[ex.id];
+    const last = getLastExerciseLog(ex.id);
+    if (!cur) {
+      draft.exercises[ex.id] = Array.from({ length: targetN }, (_, idx) => {
+        const prev = last ? (last[idx] || last[last.length - 1]) : null;
+        return {
+          w: prev && prev.w !== "" ? prev.w : "",
+          r: prev && prev.r !== "" ? prev.r : "",
+          rpe: prev && prev.rpe !== "" ? prev.rpe : "",
+          done: false
+        };
+      });
+    } else if (cur.length < targetN) {
+      // Expand gently when turning Re-Entry/Deload OFF without touching logged sets
+      while (cur.length < targetN) {
+        const ref = cur[cur.length - 1] || (last ? last[last.length - 1] : null);
+        cur.push({
+          w: ref && ref.w !== "" ? ref.w : "",
+          r: ref && ref.r !== "" ? ref.r : "",
+          rpe: ref && ref.rpe !== "" ? ref.rpe : "",
+          done: false
+        });
+      }
+    } else if (cur.length > targetN) {
+      // Trim only trailing unchecked rows so completed sets are never lost
+      while (cur.length > targetN && !cur[cur.length - 1].done) {
+        cur.pop();
+      }
+    }
+  });
 }
 
 function getLastExerciseLog(exId) {
@@ -644,24 +720,7 @@ function getOrInitDraft(dayKey, weekInfo) {
   draft.warmup = draft.warmup || {};
   draft.restChecks = draft.restChecks || {};
   draft.exercises = draft.exercises || {};
-
-  if (dayObj.exercises) {
-    dayObj.exercises.forEach(ex => {
-      if (!draft.exercises[ex.id]) {
-        const nSets = getTargetSets(ex, weekInfo);
-        const last = getLastExerciseLog(ex.id);
-        draft.exercises[ex.id] = Array.from({ length: nSets }, (_, idx) => {
-          const prev = last ? (last[idx] || last[last.length - 1]) : null;
-          return {
-            w: prev && prev.w !== "" ? prev.w : "",
-            r: prev && prev.r !== "" ? prev.r : "",
-            rpe: prev && prev.rpe !== "" ? prev.rpe : "",
-            done: false
-          };
-        });
-      }
-    });
-  }
+  syncDraftSetsToMode(draft, dayObj, weekInfo);
   saveState();
   return draft;
 }
@@ -912,8 +971,8 @@ document.getElementById("tempoCloseBtn").onclick = () => {
 /* ==========================================================================
    RENDER WORKOUT TAB
    ========================================================================== */
-function checkDoubleProgression(ex, setsArr, isDeload) {
-  if (isDeload || ex.group === "rehab" || ex.group === "carry") return null;
+function checkDoubleProgression(ex, setsArr, isDeload, isReentry) {
+  if (isDeload || isReentry || ex.group === "rehab" || ex.group === "carry") return null;
   const checkRows = (rows) => rows && rows.length > 0 && rows.every(s => Number(s.r) >= ex.repMax);
   const currentAllDone = setsArr.every(s => s.done) && checkRows(setsArr);
   const lastLog = getLastExerciseLog(ex.id);
@@ -925,27 +984,54 @@ function checkDoubleProgression(ex, setsArr, isDeload) {
   return null;
 }
 
+function toggleReentryMode() {
+  state.reentryMode = !state.reentryMode;
+  saveState();
+  showToast(state.reentryMode ? "Week 1 Re-Entry ON (2 sets · RPE 7)" : "Full volume ON (3-4 sets)");
+  renderWorkout();
+  renderSettings();
+}
+
 function renderWorkout() {
   const weekInfo = getWeekInfo();
   const { weekNum, block } = weekInfo;
   const todayKey = new Date().getDay();
   const dayObj = PLAN_DATA.schedule[selectedDayKey];
   const draft = getOrInitDraft(selectedDayKey, weekInfo);
+  const activeRpe = block.deload ? "5-6" : (state.reentryMode ? "7.0" : block.targetRpe);
+  const activeSetsLbl = block.deload ? "2 sets (-15-20%)" : (state.reentryMode ? "2 sets/ex (Re-Entry)" : block.setsLabel);
 
-  // Week Summary Card
+  // Week Summary Card + Inline Week 1 Re-Entry Toggle
   document.getElementById("weekCard").innerHTML = `
     <div class="between">
       <div>
-        <div class="pill ${block.deload ? 'amber' : ''}">WEEK ${weekNum} OF 24 · GREEK V-TAPER</div>
-        <div class="card-title" style="margin-top:6px;">${block.focus}</div>
+        <div class="pill ${block.deload ? 'amber' : (state.reentryMode ? 'purple' : '')}">WEEK ${weekNum} OF 24 · ALL 11 MUSCLES</div>
+        <div class="card-title" style="margin-top:6px;">${state.reentryMode && !block.deload ? 'Week 1 Smart Re-Entry' : block.focus}</div>
       </div>
       <div style="text-align:right;">
-        <div class="pill green">RPE ${block.targetRpe}</div>
-        <div class="muted" style="margin-top:4px;">${block.setsLabel}</div>
+        <div class="pill green">RPE ${activeRpe}</div>
+        <div class="muted" style="margin-top:4px;">${activeSetsLbl}</div>
       </div>
     </div>
     <div class="muted" style="margin-top:6px;">${block.note}</div>
+    <div class="reentry-bar">
+      <div>
+        <div style="font-size:13.5px; font-weight:700;">Week 1 Re-Entry Mode</div>
+        <div class="muted" style="font-size:12px;">2 sets/ex · RPE 7 (~3 RIR) for first 5 sessions back</div>
+      </div>
+      <button id="reentryQuickBtn" class="btn sm ${state.reentryMode ? 'purple' : ''}">${state.reentryMode ? 'ON' : 'OFF'}</button>
+    </div>
   `;
+  document.getElementById("reentryQuickBtn").onclick = toggleReentryMode;
+
+  // Re-Entry Banner
+  const reEl = document.getElementById("reentryBanner");
+  if (state.reentryMode && !block.deload) {
+    reEl.style.display = "block";
+    reEl.textContent = "RE-ENTRY ACTIVE: 2 working sets per exercise at RPE 7 (~3 reps left in tank) so tendons & recovery adapt smoothly. Flip OFF after 5 sessions.";
+  } else {
+    reEl.style.display = "none";
+  }
 
   // Deload Banner (Weeks 6, 12, 18, 24)
   const deloadEl = document.getElementById("deloadBanner");
@@ -961,7 +1047,7 @@ function renderWorkout() {
   const achCarryEl = document.getElementById("achillesCarryBanner");
   if (prevPain > 3) {
     achCarryEl.style.display = "block";
-    achCarryEl.textContent = `LAST SESSION ACHILLES PAIN WAS ${prevPain}/10 (>3): Reduce leg load 30% and switch calf work to 3×30s Seated Isometric holds.`;
+    achCarryEl.textContent = `LAST SESSION ACHILLES PAIN WAS ${prevPain}/10 (>3): Reduce leg load ~30% and switch calf work to 3×30s Seated Isometric holds.`;
   } else {
     achCarryEl.style.display = "none";
   }
@@ -984,11 +1070,11 @@ function renderWorkout() {
         <div class="card-title" style="margin:0;">${dayObj.short}: ${dayObj.title}</div>
         <div class="muted">${dayObj.subtitle}</div>
       </div>
-      ${dayObj.optionalDay ? '<span class="pill amber">OPTIONAL</span>' : `<span class="pill">${localDateStr()}</span>`}
+      <span class="pill">${localDateStr()}</span>
     </div>
   `;
 
-  // Warm-up Checklist (Shown on Lift days)
+  // Warm-up Checklist (Lift days)
   const wuEl = document.getElementById("warmupContainer");
   if (dayObj.type === "lift") {
     const wuDone = PLAN_DATA.warmup.filter(w => draft.warmup[w.id]).length;
@@ -996,7 +1082,7 @@ function renderWorkout() {
       <div class="card">
         <details ${wuDone < PLAN_DATA.warmup.length ? 'open' : ''}>
           <summary class="between">
-            <span>5-Min Pre-Lift Warm-Up + Short-Foot Arch Drill</span>
+            <span>4-Min Pre-Lift Warm-Up + Arch Drill</span>
             <span class="pill ${wuDone === PLAN_DATA.warmup.length ? 'green' : ''}">${wuDone}/${PLAN_DATA.warmup.length}</span>
           </summary>
           <div style="margin-top:8px;">
@@ -1036,21 +1122,26 @@ function renderWorkout() {
     dayObj.exercises.forEach(ex => {
       const setsArr = draft.exercises[ex.id] || [];
       const allDone = setsArr.length > 0 && setsArr.every(s => s.done);
-      const progMsg = checkDoubleProgression(ex, setsArr, block.deload);
+      const progMsg = checkDoubleProgression(ex, setsArr, block.deload, state.reentryMode);
       const hasNumericTempo = /^\d+-\d+-\d+-\d+$/.test(ex.tempo);
       const skipCalfWarn = ex.isCalf && (prevPain > 3 || draft.achillesPain > 3);
+      const displayRpe = block.deload ? "5-6" : (state.reentryMode ? (ex.isCalf ? "Pain ≤3/10" : "7.0") : ex.rpe);
+      const restLabel = ex.restSec >= 120 ? `${ex.restSec/60}m` : `${ex.restSec}s`;
 
       html += `
-        <div class="ex-card ${allDone ? 'done' : ''}">
+        <div class="ex-card ${allDone ? 'done' : ''} ${ex.isSuperset ? 'superset' : ''}">
           <div class="between">
             <h3 class="ex-name">${ex.name}</h3>
-            ${allDone ? '<span class="pill green">DONE</span>' : ''}
+            <div class="row" style="gap:4px; flex-wrap:nowrap;">
+              ${ex.isSuperset ? '<span class="pill purple">SUP</span>' : ''}
+              ${allDone ? '<span class="pill green">DONE</span>' : ''}
+            </div>
           </div>
           <div class="ex-meta">
             <span class="pill">${setsArr.length} × ${ex.repText}</span>
             <span class="pill">Tempo ${ex.tempo}</span>
-            <span class="pill">Rest ${ex.restSec}s</span>
-            <span class="pill ${ex.group === 'rehab' ? 'amber' : ''}">RPE ${block.deload ? '5-6' : ex.rpe}</span>
+            <span class="pill">Rest ${restLabel}</span>
+            <span class="pill ${ex.group === 'rehab' ? 'amber' : ''}">RPE ${displayRpe}</span>
           </div>
           <div class="cue-box">${ex.cue}</div>
           ${skipCalfWarn ? `<div class="banner danger" style="padding:8px 10px; margin-bottom:8px; font-size:13px;">Achilles pain >3/10: Switch to light 3×30s Seated Isometric holds or skip calf work today.</div>` : ''}
@@ -1058,7 +1149,7 @@ function renderWorkout() {
           <div class="row" style="margin-bottom:10px;">
             ${ex.holdSec ? `<button class="btn sm" data-ex-hold="${ex.id}" data-sec="${ex.holdSec}">⏱ ${ex.holdSec}s Hold Timer</button>` : ''}
             ${hasNumericTempo ? `<button class="btn sm" data-ex-tempo="${ex.id}">🎯 Tempo Guide</button>` : ''}
-            <button class="btn sm" data-ex-rest="${ex.id}">⏲ Rest ${ex.restSec}s</button>
+            <button class="btn sm" data-ex-rest="${ex.id}">⏲ Rest ${restLabel}</button>
           </div>
           <div class="set-header"><span>Set</span><span>kg</span><span>${ex.group === 'carry' ? 'm' : 'Reps'}</span><span>RPE</span><span>Done</span></div>
           ${setsArr.map((s, idx) => `
@@ -1066,7 +1157,7 @@ function renderWorkout() {
               <div class="set-num">${idx + 1}</div>
               <input type="number" step="0.5" inputmode="decimal" placeholder="kg" value="${s.w}" data-in="${ex.id}|${idx}|w">
               <input type="number" step="1" inputmode="numeric" placeholder="${ex.repMax}" value="${s.r}" data-in="${ex.id}|${idx}|r">
-              <input type="number" step="0.5" inputmode="decimal" placeholder="${block.targetRpe}" value="${s.rpe}" data-in="${ex.id}|${idx}|rpe">
+              <input type="number" step="0.5" inputmode="decimal" placeholder="${state.reentryMode ? '7' : block.targetRpe}" value="${s.rpe}" data-in="${ex.id}|${idx}|rpe">
               <button class="set-check ${s.done ? 'checked' : ''}" data-tick="${ex.id}|${idx}">✓</button>
             </div>
           `).join("")}
@@ -1074,13 +1165,13 @@ function renderWorkout() {
       `;
     });
 
-    // Office NEAT Steps Check (Replaces Wasted Gym Cardio)
+    // Office NEAT Steps Check
     html += `
       <div class="card">
         <div class="between">
           <div>
             <div class="card-title" style="margin:0;">Daily Office Steps Check (NEAT Cardio)</div>
-            <div class="muted">8,000-10,000 office steps = fat-burning cardio done. Only do a 15-min walk after dinner if daily steps <6,000.</div>
+            <div class="muted">8,000–10,000 store steps cover fat-burning cardio. Add a 15-min post-dinner walk only if daily steps drop under 6,000.</div>
           </div>
           <button class="set-check ${draft.officeStepsOk ? 'checked' : ''}" id="stepsDoneBtn">✓</button>
         </div>
@@ -1137,8 +1228,8 @@ function renderWorkout() {
     // Wed & Sun Full Rest + Foot Arch & Posture Checklist
     bodyEl.innerHTML = `
       <div class="card">
-        <div class="card-title">${dayObj.short}: Rest, Foot Arch & Posture Checklist</div>
-        <div class="muted" style="margin-bottom:8px;">Muscle grows during rest. Keep your 2-min foot arch drill & posture check consistent.</div>
+        <div class="card-title">${dayObj.short}: Rest, Foot Arch & Posture (10 min)</div>
+        <div class="muted" style="margin-bottom:8px;">Muscle grows during rest. Stay consistent with your arch drill & posture work.</div>
         ${PLAN_DATA.restDayChecklist.map(item => `
           <div class="check-item">
             <button class="set-check ${draft.restChecks[item.id] ? 'checked' : ''}" data-rc="${item.id}">✓</button>
@@ -1195,6 +1286,7 @@ function renderWorkout() {
       date: localDateStr(),
       dayKey: selectedDayKey,
       week: weekNum,
+      reentry: Boolean(state.reentryMode),
       title: `${dayObj.short}: ${dayObj.title}`,
       type: dayObj.type,
       achillesPain: Number(draft.achillesPain || 0),
@@ -1422,7 +1514,7 @@ function renderHistory() {
     return `
       <div style="padding:10px 0; border-bottom:1px solid var(--border);">
         <div class="between">
-          <div><strong>${s.date}</strong> · ${s.title} <span class="pill">Wk ${s.week}</span></div>
+          <div><strong>${s.date}</strong> · ${s.title} <span class="pill">Wk ${s.week}${s.reentry ? ' RE' : ''}</span></div>
           <span class="pill ${s.achillesPain > 3 ? 'red' : 'green'}">Pain ${s.achillesPain}/10</span>
         </div>
         ${exSummary}
@@ -1442,13 +1534,27 @@ function renderHistory() {
 }
 
 /* ==========================================================================
-   SETTINGS, JSON EXPORT / IMPORT & NAVIGATION
+   SETTINGS, MUSCLE AUDIT, JSON EXPORT / IMPORT & NAVIGATION
    ========================================================================== */
 function renderSettings() {
   document.getElementById("startDateInput").value = state.startDate;
+
+  const reBtn = document.getElementById("reentrySettingsBtn");
+  reBtn.textContent = state.reentryMode ? "ON" : "OFF";
+  reBtn.className = `btn sm ${state.reentryMode ? 'purple' : ''}`;
+
   const beepBtn = document.getElementById("beepToggleBtn");
   beepBtn.textContent = state.softBeep ? "ON" : "OFF";
   beepBtn.className = `btn sm ${state.softBeep ? 'success' : ''}`;
+
+  document.getElementById("muscleAuditWrap").innerHTML = `
+    <table class="table-list">
+      <thead><tr><th>#</th><th>Muscle</th><th>Sets/Wk</th><th>Focus</th></tr></thead>
+      <tbody>
+        ${PLAN_DATA.muscleAudit.map(m => `<tr><td>${m.num}</td><td><strong>${m.name}</strong></td><td>${m.sets}</td><td class="muted">${m.angle}</td></tr>`).join("")}
+      </tbody>
+    </table>
+  `;
 }
 
 document.getElementById("saveStartDateBtn").onclick = () => {
@@ -1459,6 +1565,8 @@ document.getElementById("saveStartDateBtn").onclick = () => {
   showToast("Start date updated!");
   renderWorkout();
 };
+
+document.getElementById("reentrySettingsBtn").onclick = toggleReentryMode;
 
 document.getElementById("beepToggleBtn").onclick = () => {
   state.softBeep = !state.softBeep;
@@ -1471,7 +1579,7 @@ document.getElementById("exportJsonBtn").onclick = () => {
   const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = `greek_gym_backup_${localDateStr()}.json`;
+  a.download = `greek11_gym_backup_${localDateStr()}.json`;
   a.click();
   URL.revokeObjectURL(a.href);
   showToast("Backup downloaded!");
